@@ -1,0 +1,11 @@
+edificio: 2
+docentes:
+- numero_empleado: '1501'
+  nombre: Patricia Guadalupe Mora Gonzales
+  especialidad: Entornos
+- numero_empleado: '1852'
+  nombre: Jose Luis F. Leandro
+  especialidad: Redes
+- numero_empleado: '1043'
+  nombre: Alan de Jesus Diaz Flores
+  especialidad: Software

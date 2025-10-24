@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<edificio numero="2">
+  <docentes>
+    <docente>
+      <numero_empleado>1501</numero_empleado>
+      <nombre>Patricia Guadalupe Mora Gonzales</nombre>
+      <especialidad>Entornos</especialidad>
+    </docente>
+    <docente>
+      <numero_empleado>1852</numero_empleado>
+      <nombre>Jose Luis F. Leandro</nombre>
+      <especialidad>Redes</especialidad>
+    </docente>
+    <docente>
+      <numero_empleado>1043</numero_empleado>
+      <nombre>Alan de Jesus Diaz Flores</nombre>
+      <especialidad>Software</especialidad>
+    </docente>
+  </docentes>
+</edificio>
